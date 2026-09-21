@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign Legacy",
+  "description": "A dossier-style log detailing the recovery of private trusts and the transition to a sovereign-governed land preservation framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
